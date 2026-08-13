@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0a1636"/><stop offset="1" stop-color="#2a1245"/></linearGradient><linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9784f"/><stop offset="1" stop-color="#6f3e2e"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#bg)"/><circle cx="180" cy="120" r="120" fill="#8b5cf6" opacity=".16"/><circle cx="1030" cy="130" r="160" fill="#22d3ee" opacity=".1"/>
+<rect y="500" width="1200" height="200" fill="url(#desk)"/>
+<rect x="410" y="110" width="560" height="340" rx="26" fill="#172142" stroke="#7088e8" stroke-width="6"/>
+<rect x="445" y="145" width="490" height="270" rx="12" fill="#edf3ff"/>
+<rect x="475" y="175" width="235" height="25" rx="8" fill="#293b75"/><rect x="475" y="215" width="320" height="12" rx="6" fill="#9aa9ca"/>
+<rect x="475" y="250" width="270" height="100" rx="15" fill="#dbe5ff"/><path d="M500 325 Q555 270 610 310 T720 285" fill="none" stroke="#5978df" stroke-width="8"/>
+<circle cx="840" cy="250" r="72" fill="#e8efff" stroke="#5978df" stroke-width="5"/><rect x="800" y="235" width="80" height="52" rx="18" fill="#7a5bd7"/><circle cx="825" cy="260" r="6" fill="#fff"/><circle cx="855" cy="260" r="6" fill="#fff"/><path d="M825 278q15 13 30 0" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M520 510h360" stroke="#3b241c" stroke-width="20"/><path d="M565 505v-80h270v80" fill="#0b142e"/>
+<rect x="300" y="420" width="150" height="90" rx="10" fill="#151e3d" stroke="#6d80cc" stroke-width="4"/><rect x="320" y="438" width="110" height="52" rx="7" fill="#e8efff"/>
+<path d="M170 520v-120M170 400l-55 35M170 400l55 35M105 455h130" stroke="#d7b07b" stroke-width="9"/><path d="M120 445h100" stroke="#7c4a34" stroke-width="6"/>
+<path d="M100 570h160M125 570l-25 60M235 570l25 60" stroke="#e7c08c" stroke-width="10"/>
+<text x="55" y="85" fill="#aebcff" font-family="Arial" font-size="28" font-weight="700">NLP • GENERATIVE AI • LEGAL ASSISTANT</text>
+<text x="470" y="385" fill="#263b78" font-family="Arial" font-size="25" font-weight="700">ASK YOUR LEGAL QUESTION</text>
+</svg>
